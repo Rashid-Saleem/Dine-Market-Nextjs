@@ -1,0 +1,106 @@
+[
+    {
+        "product": {
+            "_id": "adce383b-ef7f-4c5f-aaa4-66f8f5be6ccf",
+            "sizes": "XXS,XS,S,M,L,XL,XXL,3XL,4XL",
+            "_createdAt": "2023-05-27T10:42:00Z",
+            "additionalInfo": "Embroidered Kurta Set",
+            "_updatedAt": "2023-06-14T19:21:04Z",
+            "isFastFashion": false,
+            "image": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/19524874/2022/8/17/0fb689b3-28b4-4f6a-be08-a2ce9dfedcdc1660715206206QOMNBluePrintMandarinCollarTop1.jpg",
+            "productId": 23142798,
+            "_type": "product",
+            "year": "2022",
+            "rating": 0,
+            "ratingCount": 0,
+            "category": "Kurta Sets",
+            "inventoryInfo": [
+                {
+                    "inventory": 5,
+                    "skuId": 73678892,
+                    "available": true,
+                    "label": "XS",
+                    "_key": "ULCF4dK3"
+                }
+            ],
+            "discountDisplayLabel": "(20% OFF)",
+            "discount": 1400,
+            "product": "HANDME Ethnic Motifs Embroidered Chikankari Kurta with Trousers",
+            "_rev": "lapoBY7hdSCF2ztDcP9jBx",
+            "productName": "HANDME Ethnic Motifs Embroidered Chikankari Kurta with Trousers",
+            "price": 5599,
+            "brand": "HANDME",
+            "mrp": 6999,
+            "thumbnails": [
+                {
+                    "label": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/19524874/2022/8/17/0fb689b3-28b4-4f6a-be08-a2ce9dfedcdc1660715206206QOMNBluePrintMandarinCollarTop1.jpg",
+                    "_key": "1a3812898e84"
+                },
+                {
+                    "label": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/19524874/2022/8/17/3e0ddfe1-bfd1-4e50-80c0-617e728c3c2d1660715206221QOMNBluePrintMandarinCollarTop2.jpg",
+                    "_key": "2bb72f892e19"
+                },
+                {
+                    "label": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/19524874/2022/8/17/51dc4009-50f6-4d24-9ef8-258bb16558211660715206214QOMNBluePrintMandarinCollarTop3.jpg",
+                    "_key": "8fd4e54a42c2"
+                }
+            ],
+            "gender": "Women",
+            "primaryColour": "Off White"
+        },
+        "quantity": 4,
+        "orderItemSize": "defaultSize"
+    },
+    {
+        "product": {
+            "_createdAt": "2023-05-27T10:39:54Z",
+            "additionalInfo": "Women Embroidered Kurta Set",
+            "_updatedAt": "2023-06-14T19:19:34Z",
+            "image": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/22120556/2023/2/25/986d6f97-fe9b-487a-9c64-f577e0a32c491677314970316KhushalKwomenEmbroideryKurtaandpalazzowithdupattaset7.jpg",
+            "ratingCount": 2224,
+            "discountDisplayLabel": "(70% OFF)",
+            "productName": "SINGNI Women Purple Ethnic Motifs Embroidered Mirror Work Kurta with Trousers & Dupatta",
+            "discount": 3500,
+            "_type": "product",
+            "category": "Kurta Sets",
+            "gender": "Women",
+            "rating": 4.182553768157959,
+            "price": 1499,
+            "isFastFashion": true,
+            "product": "SINGNI Women Purple Ethnic Motifs Embroidered Mirror Work Kurta with Trousers & Dupatta",
+            "productId": 20695836,
+            "_id": "87781ba2-23dd-4e48-bd82-e0f0024ae927",
+            "_rev": "lzrjvqi1ajBWgFxhLYyOs8",
+            "year": "2022",
+            "sizes": "S,M,L,XL,XXL,3XL",
+            "brand": "SINGNI",
+            "inventoryInfo": [
+                {
+                    "label": "M",
+                    "_key": "3GxlFrOJ",
+                    "inventory": 170,
+                    "skuId": 64809482,
+                    "available": true
+                }
+            ],
+            "mrp": 4999,
+            "thumbnails": [
+                {
+                    "label": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/22120556/2023/2/25/986d6f97-fe9b-487a-9c64-f577e0a32c491677314970316KhushalKwomenEmbroideryKurtaandpalazzowithdupattaset7.jpg",
+                    "_key": "6c158c877c28"
+                },
+                {
+                    "_key": "f8e8ef0ec001",
+                    "label": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/22120556/2023/2/25/6e3f0795-5493-49b8-b192-3e52b9ba0e971677314970359KhushalKwomenEmbroideryKurtaandpalazzowithdupattaset2.jpg"
+                },
+                {
+                    "label": "https://assets.myntassets.com/h_720,q_90,w_540/v1/assets/images/22120556/2023/2/25/abeeeea7-e1ee-48b2-92f9-87f818de09f81677314970300KhushalKwomenEmbroideryKurtaandpalazzowithdupattaset4.jpg",
+                    "_key": "e5aa4bf4a232"
+                }
+            ],
+            "primaryColour": "Purple"
+        },
+        "quantity": 1,
+        "orderItemSize": "defaultSize"
+    }
+]
